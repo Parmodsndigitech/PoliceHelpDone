@@ -1,0 +1,3 @@
+/Users/sndigitechpvtltd/Downloads/Github/PoliceHelp/android/app/.cxx/Debug/1ji1c2bu/x86_64/CMakeFiles/appmodules.dir
+/Users/sndigitechpvtltd/Downloads/Github/PoliceHelp/android/app/.cxx/Debug/1ji1c2bu/x86_64/CMakeFiles/edit_cache.dir
+/Users/sndigitechpvtltd/Downloads/Github/PoliceHelp/android/app/.cxx/Debug/1ji1c2bu/x86_64/CMakeFiles/rebuild_cache.dir
